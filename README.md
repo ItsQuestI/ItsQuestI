@@ -1,16 +1,13 @@
-## Hi there 👋
+## hey, i'm ItsQuestI 👋
 
-<!--
-**ItsQuestI/ItsQuestI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Singapore.
 
-Here are some ideas to get you started:
+- 👯 Open to collaborating on open-source projects
+- 💬 Ask me about Linux
+- 🔭 Currently working on performance tuning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsQuestI&layout=compact&langs_count=8&hide_border=true&theme=dracula" alt="Top languages" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ItsQuestI&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dracula" alt="ItsQuestI GitHub stats" />
+
+<img src="https://img.shields.io/badge/Linux-e3b341?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/WebAssembly-e3b341?style=for-the-badge&logoColor=white" alt="WebAssembly" /> <img src="https://img.shields.io/badge/Rust-e3b341?style=for-the-badge&logoColor=white" alt="Rust" />
